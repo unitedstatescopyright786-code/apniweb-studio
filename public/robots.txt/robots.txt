@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://unitedstatescopyright786-code.github.io/apniweb-studio/sitemap.xml
+
+
