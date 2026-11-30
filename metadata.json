@@ -1,0 +1,6 @@
+{
+  "name": "ApniWeb Studio — Business Websites Pakistan",
+  "description": "Fast, mobile-friendly websites for restaurants, salons, dental clinics, shops and boutiques in Pakistan — ready to bring customers on WhatsApp. Contact: 03440330918.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
